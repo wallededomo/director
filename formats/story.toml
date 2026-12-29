@@ -1,0 +1,24 @@
+summary = "A quiet invented story for falling asleep, with one gentle moral"
+min_seconds = 420
+max_seconds = 600
+lead = "narrator"
+max_plain_seconds = 600
+review = ["drama", "audience", "direction"]
+
+[[scenes]]
+id = "evening"
+name = "Evening"
+purpose = "One thing in a room and what it wishes for"
+seconds = 120
+
+[[scenes]]
+id = "wonder"
+name = "Wonder"
+purpose = "A small trouble, warm and funny, without fright"
+seconds = 240
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "The wish again, one moral in one sentence, then two quiet sentences"
+seconds = 120

@@ -1,0 +1,30 @@
+summary = "A small hero with a goal, setbacks, silence and a payoff"
+min_seconds = 45
+max_seconds = 360
+lead = "narrator"
+max_plain_seconds = 15
+review = ["drama", "audience", "direction", "retelling"]
+
+[[scenes]]
+id = "goal"
+name = "The goal"
+purpose = "What the hero wants, seen in one picture"
+seconds = 35
+
+[[scenes]]
+id = "setback"
+name = "The setback"
+purpose = "It fails; music and speech stop"
+seconds = 50
+
+[[scenes]]
+id = "choice"
+name = "The choice"
+purpose = "What the hero does although it is hard"
+seconds = 50
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "The goal is reached on screen or honestly given up"
+seconds = 45

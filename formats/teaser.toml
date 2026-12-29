@@ -1,0 +1,24 @@
+summary = "One invitation that ends in one thing to do"
+min_seconds = 15
+max_seconds = 60
+lead = "narrator"
+max_plain_seconds = 5
+review = ["audience", "direction"]
+
+[[scenes]]
+id = "hook"
+name = "Hook"
+purpose = "A picture that raises the question"
+seconds = 12
+
+[[scenes]]
+id = "turn"
+name = "Turn"
+purpose = "The unexpected answer"
+seconds = 18
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "One call to act, address and credits"
+seconds = 15

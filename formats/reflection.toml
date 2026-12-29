@@ -1,0 +1,24 @@
+summary = "A calm look back on one day, from checked facts only"
+min_seconds = 180
+max_seconds = 300
+lead = "narrator"
+max_plain_seconds = 300
+review = ["fairness", "audience"]
+
+[[scenes]]
+id = "fact"
+name = "The fact"
+purpose = "One thing that verifiably happened"
+seconds = 60
+
+[[scenes]]
+id = "doubt"
+name = "The doubt"
+purpose = "What it means, what speaks against it, what stays unknown"
+seconds = 120
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "The fact again, in a changed light, and a quiet end"
+seconds = 60

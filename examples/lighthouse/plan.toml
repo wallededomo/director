@@ -1,0 +1,104 @@
+format = "explainer"
+title = "Counting the Dark"
+language = "en"
+question = "How does a sailor know at night which coast lies ahead?"
+question_returns = "return"
+
+[picture]
+width = 1920
+height = 1080
+fps = 25
+
+[[terms]]
+word = "characteristic"
+scene = "model"
+plain = "The rhythm of a lighthouse, like a ringtone you recognise"
+picture = "Beam, dark, beam, drawn as long and short strokes"
+
+[[scenes]]
+id = "puzzle"
+name = "The dark coast"
+seconds = 20
+talk = "You stand on a boat at night. Somewhere there are rocks. How do you know where?"
+picture = "A boat, black water, nothing else."
+sound = "Waves, no music."
+open = []
+speech = { narrator = 12 }
+
+[[scenes]]
+id = "model"
+name = "The turning light"
+seconds = 60
+talk = "A lamp turns in a tower. Its beam sweeps past you, then it is dark, then it comes again. Every tower has its own rhythm; sailors call it the characteristic."
+picture = "The tower grows line by line; the beam passes the boat."
+sound = "A soft note each time the beam passes."
+open = ["Is the rhythm audible without the picture?"]
+speech = { narrator = 36 }
+
+[[scenes]]
+id = "limit"
+name = "The limit"
+seconds = 30
+talk = "In thick fog the beam does not reach you. Then the rhythm helps nobody."
+picture = "Fog covers the beam."
+sound = "The note grows dull."
+open = []
+speech = { narrator = 18 }
+
+[[scenes]]
+id = "return"
+name = "The dark coast again"
+seconds = 20
+talk = "You stand on the same boat. You count the dark seconds. Now you know which rocks these are."
+picture = "The first picture, with the beam."
+sound = "Waves, then the title music."
+open = []
+speech = { narrator = 12 }
+
+[[shots]]
+id = "boat"
+scene = "puzzle"
+seconds = 8
+technique = "plain"
+frames = 1
+inputs = ["lamp.svg"]
+
+[[shots]]
+id = "water"
+scene = "puzzle"
+seconds = 12
+technique = "loop"
+frames = 100
+inputs = ["lamp.svg"]
+
+[[shots]]
+id = "tower"
+scene = "model"
+seconds = 30
+technique = "drawn"
+frames = 300
+inputs = ["lamp.svg"]
+
+[[shots]]
+id = "beam"
+scene = "model"
+seconds = 30
+technique = "loop"
+frames = 100
+inputs = ["lamp.svg"]
+
+[[shots]]
+id = "fog"
+scene = "limit"
+seconds = 30
+technique = "drawn"
+frames = 250
+inputs = ["lamp.svg"]
+
+[[shots]]
+id = "coast"
+scene = "return"
+seconds = 20
+technique = "still"
+frames = 1
+inputs = ["lamp.svg"]

@@ -1,0 +1,30 @@
+summary = "One recommendation with its reason, its sums and its catch"
+min_seconds = 45
+max_seconds = 300
+lead = "narrator"
+max_plain_seconds = 10
+review = ["audience", "fairness", "direction"]
+
+[[scenes]]
+id = "need"
+name = "The need"
+purpose = "Who has the problem, shown and not listed"
+seconds = 20
+
+[[scenes]]
+id = "sums"
+name = "The sums"
+purpose = "What it costs and saves; estimates are called estimates"
+seconds = 45
+
+[[scenes]]
+id = "catch"
+name = "The catch"
+purpose = "For whom it is the wrong choice"
+seconds = 20
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "One clear recommendation for the person from the start"
+seconds = 15
