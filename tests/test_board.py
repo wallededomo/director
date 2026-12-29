@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from studio.board import write
-from tests.support import film
+from tests._film import film
 
 
 class BoardTest(unittest.TestCase):

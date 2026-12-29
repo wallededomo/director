@@ -5,7 +5,7 @@ from pathlib import Path
 
 from studio.files import PlanError
 from studio.shots import cost, frames, keep, read_kept, todo
-from tests.support import FOLDER, film
+from tests._film import FOLDER, film
 
 
 class ShotTest(unittest.TestCase):

@@ -4,7 +4,7 @@ import unittest
 from studio.files import PlanError, format_names, read, read_format
 from studio.plan import check
 from studio.start import create
-from tests.support import film, form, scratch
+from tests._film import film, form, scratch
 
 
 class PlanTest(unittest.TestCase):
