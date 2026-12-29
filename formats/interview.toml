@@ -1,0 +1,42 @@
+summary = "A guest answers one open question; the host asks, doubts and draws"
+min_seconds = 900
+max_seconds = 2700
+lead = "guest"
+max_plain_seconds = 20
+review = ["drama", "audience", "fairness", "direction", "retelling"]
+
+[[scenes]]
+id = "arrive"
+name = "Arrive"
+purpose = "Title music, a calm room, who the guest is and the question of the film"
+seconds = 120
+
+[[scenes]]
+id = "incident"
+name = "The incident"
+purpose = "The guest tells one concrete mistake or moment, not a job description"
+seconds = 180
+
+[[scenes]]
+id = "work"
+name = "The work"
+purpose = "One example a newcomer can follow, drawn while it is told"
+seconds = 240
+
+[[scenes]]
+id = "dispute"
+name = "The dispute"
+purpose = "The strongest objection, and the answer the guest really gave to it"
+seconds = 300
+
+[[scenes]]
+id = "person"
+name = "The person"
+purpose = "A personal question, a pause, no feelings put into the guest's mouth"
+seconds = 240
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "The first question again, seen differently; the guest asks back"
+seconds = 180

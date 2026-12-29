@@ -1,0 +1,30 @@
+summary = "One idea in small steps for people who never asked for a manual"
+min_seconds = 45
+max_seconds = 300
+lead = "narrator"
+max_plain_seconds = 10
+review = ["audience", "fairness", "direction", "retelling"]
+
+[[scenes]]
+id = "puzzle"
+name = "The puzzle"
+purpose = "An everyday moment in which the idea is missing"
+seconds = 20
+
+[[scenes]]
+id = "model"
+name = "The model"
+purpose = "One picture that stands for the idea and grows with the words"
+seconds = 60
+
+[[scenes]]
+id = "limit"
+name = "The limit"
+purpose = "Where the picture stops being true, with a checked source"
+seconds = 30
+
+[[scenes]]
+id = "return"
+name = "Return"
+purpose = "The everyday moment again, now solved"
+seconds = 20

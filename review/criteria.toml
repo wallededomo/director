@@ -1,0 +1,125 @@
+[[criteria]]
+id = "stakes"
+role = "drama"
+stage = "script"
+question = "Is it clear what somebody can win or lose, before the second scene?"
+
+[[criteria]]
+id = "tension"
+role = "drama"
+stage = "script"
+question = "Does the open question pull through every scene?"
+
+[[criteria]]
+id = "humour"
+role = "drama"
+stage = "script"
+question = "Do the jokes grow out of the talk, without cutting an answer short?"
+
+[[criteria]]
+id = "listening"
+role = "drama"
+stage = "script"
+question = "Does the host follow up on what was really said?"
+
+[[criteria]]
+id = "ending"
+role = "drama"
+stage = "script"
+question = "Has the view of the first question changed at the end?"
+
+[[criteria]]
+id = "orientation"
+role = "audience"
+stage = "script"
+question = "Can a newcomer say who speaks, where and why, after the first answer?"
+
+[[criteria]]
+id = "plain-words"
+role = "audience"
+stage = "script"
+question = "Does an everyday example come before each technical word?"
+
+[[criteria]]
+id = "knowledge"
+role = "audience"
+stage = "script"
+question = "Can the viewer do or explain something new afterwards?"
+
+[[criteria]]
+id = "ears-only"
+role = "audience"
+stage = "sample"
+question = "Is the conflict clear without the picture?"
+
+[[criteria]]
+id = "facts"
+role = "fairness"
+stage = "script"
+question = "Is it marked what is proven, estimated and opinion?"
+
+[[criteria]]
+id = "power"
+role = "fairness"
+stage = "script"
+question = "Is it said who may decide what, and who may not?"
+
+[[criteria]]
+id = "wording"
+role = "fairness"
+stage = "script"
+question = "Are charged comparisons placed in context, with the other view heard?"
+
+[[criteria]]
+id = "meaning"
+role = "fairness"
+stage = "script"
+question = "Does every shortened quote keep its meaning and its question?"
+
+[[criteria]]
+id = "feelings"
+role = "fairness"
+stage = "script"
+question = "Does each feeling come from the speaker and not from the narrator?"
+
+[[criteria]]
+id = "pace"
+role = "direction"
+stage = "sample"
+question = "Do music and pauses leave time to arrive?"
+
+[[criteria]]
+id = "reactions"
+role = "direction"
+stage = "sample"
+question = "Is it visible that the listening figure listens?"
+
+[[criteria]]
+id = "camera"
+role = "direction"
+stage = "sample"
+question = "Does each close-up and move have a reason, and does the room stand still?"
+
+[[criteria]]
+id = "drawings"
+role = "direction"
+stage = "sample"
+question = "Do drawings grow inside the scene instead of standing in as slides?"
+
+[[criteria]]
+id = "voices"
+role = "direction"
+stage = "sample"
+question = "Are voices clear and unhurried on a telephone?"
+
+[[criteria]]
+id = "whole-film"
+role = "direction"
+stage = "cut"
+question = "Was the finished file watched and heard from start to end?"
+
+[[criteria]]
+id = "retold"
+role = "retelling"
+stage = "script"
+question = "Does a reader without briefing retell the point the film wants to make?"
