@@ -75,7 +75,7 @@ def draw(plan):
 def write(plan, path):
     path = Path(path)
     board = {
-        "type": "excalidraw", "version": 2, "source": "film-direction", "elements": [],
+        "type": "excalidraw", "version": 2, "source": "director", "elements": [],
         "appState": {"viewBackgroundColor": "#ffffff"}, "files": {},
     }
     if path.exists():
