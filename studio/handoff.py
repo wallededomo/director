@@ -125,7 +125,7 @@ def main():
         else:
             result = decide(state)
     except (OSError, KeyError, TypeError, AttributeError, ValueError) as error:
-        parser.error(f'unusable input, correct it as docs/handoff.md shows: {error}')
+        parser.error(f'unusable input, see docs/handoff.md: {error}')
     print(json.dumps(result, sort_keys=True))
 
 
