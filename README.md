@@ -1,4 +1,16 @@
-# Film Direction
+# Director
+
+## Continue after the last render
+
+Run `python3 -m studio.handoff /path/to/state.json` after each receipt and on a periodic recovery tick. The command only reads evidence and returns the first missing step. Use `make test` in CI.
+
+```json
+{"expected":["opening"],"verified":["opening"],"failed":[],"paused":false,"sound":false,"timing":false,"coverage":false,"assembled":false,"reviewed":false}
+```
+
+This returns `sound`, not success. First handle `paused`, `repair` or `receive` without duplicating live orders. Verify payloads before counting receipts. Then check sound, timing, complete frame coverage (no placeholders), assembled streams and editorial review in that order. `hold` never grants publication rights.
+
+The local runner owns a single lease, rebuilds evidence from current input and output hashes and commits each receipt atomically. Invalidate downstream receipts when a dependency changes. Retry partial transfers with backoff, report stalls, and preserve the exit code of failed workers. Keep scripts, scenes and cut lists in the private film project. Keep credentials, recordings, identities, approvals and machine settings outside both repositories.
 
 Plan, direct and check films with an AI agent, without wasting tokens or computing time. For interviews, explainers, stories and four more kinds of film.
 
