@@ -2,6 +2,8 @@
 
 ## Continue after the last render
 
+For missing pictures, [plan all render orders in one call](docs/handoff.md). The steps `sound` and `timing` are machine checks; an editorial hold is a separate decision.
+
 Run `python3 -m studio.handoff /path/to/state.json` after each receipt and on a periodic recovery tick. The command only reads evidence and returns the first missing step. Use `make test` in CI.
 
 ```json
@@ -39,6 +41,7 @@ python3 -m studio board film.toml film.whiteboard
 | choose a kind of film | [Formats](docs/formats.md) |
 | fill in the plan | [The plan](docs/plan.md) |
 | save tokens and computing time | [Saving](docs/saving.md) |
+| order the missing clips | [Render orders](docs/handoff.md) |
 | let an agent direct | the skills below |
 
 | Skill | For |
