@@ -2,7 +2,6 @@ import argparse
 import json
 from pathlib import Path
 
-
 STEPS = ('sound', 'timing', 'coverage', 'assembled', 'reviewed')
 
 
@@ -15,13 +14,17 @@ def identifiers(state, key):
     return set(values)
 
 
-def decide(state):
+def receipts(state):
     expected, verified, failed = (identifiers(state, key) for key in ('expected', 'verified', 'failed'))
     if not expected or verified & failed or (verified | failed) - expected:
         raise ValueError('conflicting receipts')
+    return sorted(expected - verified), failed
+
+
+def decide(state):
+    missing, failed = receipts(state)
     if not all(isinstance(state[key], bool) for key in ('paused', *STEPS)):
         raise ValueError('expected boolean evidence')
-    missing = sorted(expected - verified)
     if state['paused']:
         return {'action': 'paused'}
     if failed:
