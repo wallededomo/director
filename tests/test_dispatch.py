@@ -14,7 +14,7 @@ def sha(text):
     return sha256(text.encode()).hexdigest()
 
 
-def plan(*ranges, timeline="timeline"):
+def plan(timeline, *ranges):
     clips, first = [], 1
     for beat, kind, length, done in ranges:
         last = first + length - 1
@@ -39,7 +39,7 @@ def keys(result):
     return [clip["key"] for order in result["orders"] for clip in order["ranges"]]
 
 
-FILM = plan(("one", "station", 2, False), ("one", "station", 3, False),
+FILM = plan("timeline", ("one", "station", 2, False), ("one", "station", 3, False),
             ("one", "private", 1, False), ("one", "local", 1, False),
             ("two", "local", 2, False), ("two", "local", 1, True),
             ("two", "local", 4, False))
@@ -64,7 +64,7 @@ class DispatchTest(unittest.TestCase):
         self.assertNotIn(FILM["ranges"][1]["key"], keys(claimed))
 
     def test_partial_receipt_recovers_only_the_released_rest(self):
-        film = plan(("one", "station", 2, True), ("one", "station", 3, False),
+        film = plan("timeline", ("one", "station", 2, True), ("one", "station", 3, False),
                     ("one", "station", 1, False))
         lost, running = film["ranges"][1]["key"], film["ranges"][2]["key"]
         result = dispatch(film, state(film, claims=[running]))
@@ -72,9 +72,9 @@ class DispatchTest(unittest.TestCase):
         self.assertEqual([lost], keys(result))
 
     def test_edited_timing_needs_new_evidence_and_ignores_old_claims(self):
-        old = plan(("one", "station", 4, False))
+        old = plan("timeline", ("one", "station", 4, False))
         claims = keys(dispatch(old, state(old)))
-        new = plan(("one", "station", 6, False), timeline="edited")
+        new = plan("edited", ("one", "station", 6, False))
         stale = dispatch(new, state(old, claims=claims))
         self.assertEqual("timing", stale["action"])
         self.assertNotIn("orders", stale)
@@ -89,7 +89,7 @@ class DispatchTest(unittest.TestCase):
         self.assertTrue(held["editorial_hold"])
 
     def test_complete_coverage_goes_to_assembly(self):
-        film = plan(("one", "private", 3, True))
+        film = plan("timeline", ("one", "private", 3, True))
         self.assertEqual("assemble", dispatch(film, state(film))["action"])
 
     def test_broken_plans_are_refused(self):
